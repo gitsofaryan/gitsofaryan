@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title desc">
+  <title id="title">Aryan Jain · Software Engineer</title>
+  <desc id="desc">Jabalpur, India. A simplified Lightning protocol exchange in the message viewer. One peer sends ping and the other replies pong.</desc>
+  <defs>
+    <linearGradient id="space" x2="1" y2=".25">
+      <stop stop-color="#091823"/><stop offset="1" stop-color="#0e2735"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1.2" fill="#98c4cf" opacity=".21"/>
+    </pattern>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".68" stop-color="white"/></linearGradient>
+    <mask id="field"><rect width="1120" height="300" fill="url(#fade)"/></mask>
+    <clipPath id="panel"><rect width="1120" height="300" rx="20"/></clipPath>
+    <g id="node">
+      <circle r="46" fill="currentColor" opacity=".08"/>
+      <circle r="36" fill="#0c222f" stroke="currentColor" stroke-width="1.8"/>
+      <circle r="22" fill="currentColor" opacity=".18"/>
+      <circle r="10" fill="currentColor"/>
+    </g>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="1120" height="300" fill="url(#space)"/>
+    <g mask="url(#field)">
+      <rect width="1120" height="300" fill="url(#dots)"/>
+      <g fill="none" stroke="#75dabf" stroke-opacity=".18">
+        <path d="M340 365 Q556 335 623 134 T1150 -55"/>
+        <path d="M340 371 Q563 330 627 129 T1157 -48"/>
+        <path d="M340 377 Q570 325 631 124 T1164 -41"/>
+        <path d="M340 383 Q577 320 635 119 T1171 -34"/>
+        <path d="M340 389 Q584 315 639 114 T1178 -27"/>
+        <path d="M340 395 Q591 310 643 109 T1185 -20"/>
+        <path d="M340 401 Q598 305 647 104 T1192 -13"/>
+        <path d="M340 407 Q605 300 651 99 T1199 -6"/>
+        <path d="M340 413 Q612 295 655 94 T1206 1"/>
+        <path d="M340 419 Q619 290 659 89 T1213 8"/>
+        <path d="M340 425 Q626 285 663 84 T1220 15"/>
+        <path d="M340 431 Q633 280 667 79 T1227 22"/>
+        <path d="M340 437 Q640 275 671 74 T1234 29"/>
+        <path d="M340 443 Q647 270 675 69 T1241 36"/>
+        <path d="M340 449 Q654 265 679 64 T1248 43"/>
+        <path d="M340 455 Q661 260 683 59 T1255 50"/>
+        <path d="M340 461 Q668 255 687 54 T1262 57"/>
+        <path d="M340 467 Q675 250 691 49 T1269 64"/>
+        <path d="M340 473 Q682 245 695 44 T1276 71"/>
+        <path d="M340 479 Q689 240 699 39 T1283 78"/>
+        <path d="M340 485 Q696 235 703 34 T1290 85"/>
+        <path d="M340 491 Q703 230 707 29 T1297 92"/>
+        <path d="M340 497 Q710 225 711 24 T1304 99"/>
+      </g>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <g transform="translate(59 54)" fill="#74f4cb">
+        <path d="M15 -12 L1 3 H11 L8 16 L24 -3 H14 Z"/>
+        <text x="38" y="8" font-size="20" font-weight="bold" letter-spacing="3">SOFTWARE ENGINEER</text>
+      </g>
+      <text x="54" y="174" font-size="105" font-weight="bold" letter-spacing="-5" fill="#f4f9f8">Aryan Jain</text>
+      <text x="61" y="240" font-size="28" fill="#b6d1dc">Jabalpur, India</text>
+    </g>
+    <g transform="translate(0 150)">
+      <g fill="none" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M682 -35 L717 -70 Q726 -79 740 -79 H926 Q940 -79 949 -70 L984 -35 M967 -36 L984 -35 L983 -52" stroke="#74f4cb"/>
+        <path d="M984 35 L949 70 Q940 79 926 79 H740 Q726 79 717 70 L682 35 M699 36 L682 35 L683 52" stroke="#ffc278"/>
+      </g>
+      <use href="#node" x="648" color="#74f4cb"/>
+      <use href="#node" x="1018" color="#ffc278"/>
+      <g font-family="Consolas, monospace" font-weight="bold" text-anchor="middle" font-size="27">
+        <rect x="777" y="-103" width="112" height="48" rx="11" fill="#163c3d" stroke="#429983"/>
+        <text x="833" y="-72" fill="#99f8d8">ping</text>
+        <rect x="777" y="55" width="112" height="48" rx="11" fill="#382e26" stroke="#ad8259"/>
+        <text x="833" y="86" fill="#ffd29d">pong</text>
+      </g>
+    </g>
+  </g>
+</svg>
