@@ -1,24 +1,18 @@
 # Hi, I'm Aryan Jain 👋
 
-📍 **Jabalpur, India** | **Software Engineer** | ⚡ **Summer of Bitcoin ’25** | **Protocol Labs PLDG ’26** | [**arien.vercel.app**](https://arien.vercel.app/)
+📍 **Jabalpur, India** · **Software Engineer** · **AI Agent Trainer at micro1** · [Portfolio](https://arien.vercel.app/)
 
-> **I build real-time systems and tools that help developers figure out what went wrong.**
->
-> I’ve built a live graph of Lightning messages, a Node.js memory debugger and regression tests that catch incomplete fixes from AI coding agents.
+> **I evaluate how well AI coding agents can diagnose and fix bugs from screenshots, screen recordings and code.**
+
+At **micro1**, I turn real open source pull requests into multimodal debugging tasks. I start with the bug as a user sees it, reproduce it in the codebase and write deterministic tests for the behavior a correct fix should restore.
+
+For example, imagine a draggable panel that slips outside the window. An agent might fix the exact drag shown in the recording. I’d also test what happens after resizing the window and whether the panel still moves freely inside it.
 
 ## Start here
 
-- **Read the code** · [How a Lightning test becomes a live message graph](https://github.com/gitsofaryan/lightning-event-viewer/blob/main/lightning-events/model.py)
-- **Watch the demo** · [Streaming data and resuming PyTorch training with Akave O3](https://www.youtube.com/watch?v=5zSXCAVBs64)
-- **Try an app** · [Norby](https://norbee.vercel.app/) lets you organize a local meetup and join a voice chat.
-
-## ⚡ Summer of Bitcoin
-
-A Lightning test sends a `ping`. The expected `pong` never appears. Did the peer fail to reply, or did the viewer drop the event?
-
-I built **[Lightning Event Viewer](https://github.com/gitsofaryan/lightning-event-viewer)** for **lnprototest** to make that sequence visible. A Python runner streams events through Flask-SocketIO. React Flow draws the exchange between peers as the test runs.
-
-[Windows crash fix and WebSocket logging](https://github.com/gitsofaryan/lightning-event-viewer/commit/0611b51bc95422067304334e6e22393192db3d5d) · [Backend walkthrough](https://medium.com/%40arien7/building-the-backend-for-ln-protocol-test-from-rest-apis-to-real-time-websockets-001714f99a4c) · [Frontend walkthrough](https://medium.com/%40arien7/building-a-real-time-lightning-network-visualizer-frontend-b14111e8d66f)
+- **Agent evaluation** · [RevisionBench Credit](https://github.com/gitsofaryan/RevisionBench) tests whether a spreadsheet correction carries through to a written decision. [Grader audit](https://github.com/gitsofaryan/RevisionBench/blob/main/audit-results.json)
+- **Agent debugging** · [Duo Strace](https://devpost.com/software/duo-strace-auditing-ai-agents) shows which files an agent read, which tools it called and where it got stuck.
+- **ML infrastructure** · [Watch the Akave O3 demo](https://www.youtube.com/watch?v=5zSXCAVBs64) for dataset streaming and training recovery in PyTorch.
 
 ## Projects and experiments
 
@@ -65,11 +59,13 @@ I built **[Lightning Event Viewer](https://github.com/gitsofaryan/lightning-even
 
 [Browse merged pull requests across other repositories →](https://github.com/pulls?q=is%3Apr+author%3Agitsofaryan+is%3Amerged+is%3Apublic+-user%3Agitsofaryan)
 
-## Engineering experience
+## Fellowships and open source roles
 
-- **Protocol Labs (PLDG Cohort 6)** · Worked on the Akave PyTorch integration, from [the initial proposal](https://github.com/akave-ai/akave-pldg/pull/4) through [testing and integration](https://medium.com/%40arien7/week-9-10-at-pldg-taking-decentralized-ml-from-prototype-to-merge-ready-system-eb4024a435fb).
-- **micro1** · Turned screen recordings and bug reports into coding tasks. I wrote regression tests to check both the reported bug and features a fix might break.
-- **GoQuant** · Worked on Bitget REST and WebSocket feeds in C# during backend training, keeping a local order book in sync with market updates.
+- **Fellow ’26 · [@protocol](https://github.com/protocol)** ◉ PL Dev Guild, Cohort 6. [PyTorch integration proposal](https://github.com/akave-ai/akave-pldg/pull/4)
+- **Maintainer · [@akave-ai](https://github.com/akave-ai)** ◉ [Akave O3 for PyTorch](https://github.com/gitsofaryan/akave-pytorch-o3), including dataset loading and checkpoint recovery.
+- **Exchange Developer Fellow ’25 · [@goquantio](https://github.com/goquantio)** ◉ Integrated Bitget REST and WebSocket feeds in C# to keep a local order book in sync.
+- **SoB ’25 · [@lightningnetwork](https://github.com/lightningnetwork)** ◉ Built the [Lightning Event Viewer](https://github.com/gitsofaryan/lightning-event-viewer) for lnprototest.
+- **Navigator · [@nasa](https://github.com/nasa)** ◉ NASA Space Apps Challenge, 2025 and 2026.
 
 ## Writing
 
@@ -78,7 +74,6 @@ I built **[Lightning Event Viewer](https://github.com/gitsofaryan/lightning-even
 - [My first experiments with IPFS at Protocol Labs](https://medium.com/%40arien7/week-2-exploring-ipfs-with-protocol-labs-5610c8cd10e8)
 - [From REST APIs to real-time WebSockets in lnprototest](https://medium.com/%40arien7/building-the-backend-for-ln-protocol-test-from-rest-apis-to-real-time-websockets-001714f99a4c)
 - [Building the Lightning visualizer frontend](https://medium.com/%40arien7/building-a-real-time-lightning-network-visualizer-frontend-b14111e8d66f)
-- [How I got into Summer of Bitcoin](https://medium.com/%40arien7/how-i-yolod-my-way-into-summer-of-bitcoin-chaotic-but-glorious-journey-717f57e7a99b)
 
 [More writing on Medium →](https://medium.com/@arien7)
 
@@ -144,7 +139,7 @@ I grew up in Panagar, near Jabalpur, and studied Computer Science and Business S
 
 ### From participant to judge
 
-In **2023**, my NASA Space Apps team, Magnetic Marvels, [analyzed spacecraft measurements](https://github.com/gitsofaryan/IMF-Magnetic-Reconnection-Analysis) to study magnetic reconnection near Earth. In **2025**, I returned as a **Universal Event Judge**. I was also selected as a Space Apps Navigator in 2025 and 2026.
+In **2023**, my NASA Space Apps team, Magnetic Marvels, [analyzed spacecraft measurements](https://github.com/gitsofaryan/IMF-Magnetic-Reconnection-Analysis) to study magnetic reconnection near Earth. In **2025**, I returned as a **Universal Event Judge**.
 
 ## Project index
 
